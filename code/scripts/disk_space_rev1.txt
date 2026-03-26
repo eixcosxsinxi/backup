@@ -1,0 +1,49 @@
+# import secrets file (I'll add later)
+
+# export path (I'll add back later)
+
+# df -hP will give an output of Filesystem, Size, Used, Avail, Use%, Mounted on
+
+rm -f /tmp/server_disk_vault.out
+
+for server in server-names ...
+
+do
+    #value=`timeout 4 ssh -oConnectTimeout=2 ${server} \
+	#
+	# -- df only works for mounted partitions so another tool is needed. Possibly lsblk or cat /proc/partitions
+	#
+	#df -hP -x tmpfs -x devtmpfs | awk '{ \
+	#\ # will need to parse output to get readable data
+	#}'\
+	#`
+
+	echo "SERVER [$server] TEMP [$value]" | tee -a /tmp/server_disk_vault.out
+
+    STATUS="ok"
+    if test ! -z "$value"; then
+        STATUS=`echo "$value" | awk '{ if ($1 >= 100.00) { printf("failed") } else { print("ok") } }'`
+
+# put insert statements into the disk file
+
+
+# will need to figure out the insert statement format later after I figure out how to get the readable disk space data
+
+cat >>/tmp/temp.$$ << EOF
+INSERT INTO "saSystemStatus" ("EventTime", "Location", "MetricName", "Status", "Counter", "Details")
+VALUES (CURRENT_TIMESTAMP, 'vault', 'server-temp', '${STATUS}', ${value}, '${server}');
+EOF
+	fi
+done
+
+
+# open results file and insert into database
+cat /tmp/disk.$$ | tee -a /tmp/server_disk_vault.out
+
+psql -h ${PGHOST} -p ${PGPORT} -U ${PGUSER} -d ${PGDB} < /tmp/disk.$$
+
+echo "Done" | tee -a /tmp/server_disk_vault.out
+
+# Remove temp files
+
+rm -f /tmp/*.$$

@@ -1,0 +1,69 @@
+\documentclass[12pt, letterpaper]{article}
+\usepackage{graphicx}
+\usepackage[colorlinks=true, urlcolor=blue, linkcolor=red]{hyperref}
+\graphicspath{{~/code/Java/OOP209/program1/}}
+\title{Program 1 Starship Configurator \\ \small Level attempted: 100}
+\author{Wesley Boudreau \\ CpS 209}
+\date{\today}
+\begin{document}
+\maketitle
+\pagebreak
+\begin{center}
+	Work Summary
+\end{center}
+\section{Program Report}
+\hrulefill \\
+Time spent testing and coding: 5 - 6 hours.
+\subsection{Requirements Implementation Summary}
+The following requirements have been implemented:
+\begin{itemize}
+	\item Cloned the submission repository.
+	\item Created gradle project.
+	\item Defined and tested Starship class with the following instance variables:
+	\begin{itemize}
+		\item double warp
+		\item boolean cloak
+		\item int shields
+		\item ArrayList\textless String\textgreater crew
+	\end{itemize}
+\item Defined default constructor which initializes variables to default state
+\item Defined factory fromArgs() method to take list of string args and initialize variables
+\item Made fromArgs() throw IllegalArgumentException when arg was passed in that was not valid
+\item Wrote the main() method in App.java to print to System.out the state of the Starship
+\item Wrote the main() method in App.java to try-catch exceptions and print the errors to System.err
+\item Kept all methods except for App.main() less than 30 lines
+\item Wrote the setters for warp and shields to throw exceptions when value was out of bounds
+\item Wrote fromArgs() to throw exceptions when last option was valid but had no proper value
+\item Made the crew get sorted lexographically and threw exceptions if there was an invalid crew member
+\item Wrote this report
+\end{itemize}
+\subsection{Bug Summary}
+No known bugs
+\subsection{Academic Integrity Report}
+By affixing my signature below, I certify that the accompanying work represents my own intellectual effort. 
+Furthermore, I have received no outside help other than what is documented below and/or in other source code comments. \\
+Signature: Wesley Boudreau
+\begin{center}
+	\begin{tabular}{|c|c|c|}
+		\hline
+		Name/Email/URL & Nature of help & Time spent \\
+		\hline
+		\href{https://www.google.com/search?q=how+to+throw+an+exception+in+java&oq=&gs_lcrp=EgZjaHJvbWUqBggDEEUYOzIICAAQRRgnGDsyCAgBEEUYJxg7MgYIAhBFGDsyBggDEEUYOzIGCAQQRRg8MgYIBRBFGD0yBggGEEUYPTIGCAcQLhhA0gEIOTMwOWowajGoAgCwAgA&sourceid=chrome&ie=UTF-8}{google.com} & finding syntax & $\approx$ 10 min. \\
+		\hline
+		\href{https://docs.oracle.com/en/java/javase/23/docs/api/index.html}{docs.oracle.com} & looking for syntax and methods & $\approx$ 30 min. \\
+		\hline
+		\href{https://www.youtube.com/shorts/SXHMnicI6Pg}{w3schools.com} & more syntax & $\approx$ 5 min. \\
+		\hline
+	\end{tabular}
+\end{center}
+\pagebreak
+\begin{center}
+	Test Coverage
+\end{center}
+\section{Test Coverage Report}
+\hrulefill
+\subsection{Starship}
+\includegraphics[scale=0.5]{Starship}
+\subsection{App}
+\includegraphics[scale=0.5]{App}
+\end{document}

@@ -1,0 +1,9 @@
+.root {
+    -fx-padding: 10; /* Add a small padding around the window */
+    padding: 10;     /* duplicated for compatibility */
+}
+
+/* can create other classes for FMXL to use */
+.otherclss {
+	color: #ff0;
+}

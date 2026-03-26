@@ -1,0 +1,47 @@
+name: Autograding Tests
+'on':
+- push
+- repository_dispatch
+permissions:
+  checks: write
+  actions: read
+  contents: read
+jobs:
+  run-autograding-tests:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-classroom[bot]'
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+    - name: Ensure Report Exists
+      id: auto-test-0
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Ensure Report Exists
+        setup-command: ''
+        command: test -f report.md
+        timeout: 1
+    - name: Ensure ASM Source File Exists
+      id: auto-test-1
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Ensure ASM Source File Exists
+        setup-command: ''
+        command: test -f lab10.asm
+        timeout: 1
+    - name: Ensure Project Builds Successfully
+      id: auto-test-2
+      uses: classroom-resources/autograding-command-grader@v1
+      with:
+        test-name: Ensure Project Builds Successfully
+        setup-command: sudo apt install -y nasm
+        command: nasm -f bin -o lab10.com lab10.asm
+        timeout: 1
+    - name: Autograding Reporter
+      uses: classroom-resources/autograding-grading-reporter@v1
+      env:
+        AUTO-TEST-0_RESULTS: ${{steps.auto-test-0.outputs.result}}
+        AUTO-TEST-1_RESULTS: ${{steps.auto-test-1.outputs.result}}
+        AUTO-TEST-2_RESULTS: ${{steps.auto-test-2.outputs.result}}
+      with:
+        runners: auto-test-0,auto-test-1,auto-test-2

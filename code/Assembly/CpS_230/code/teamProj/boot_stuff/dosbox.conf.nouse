@@ -1,0 +1,3 @@
+[autoexec]
+imgmount a floppy.img -t floppy -fs fat
+boot boot.img

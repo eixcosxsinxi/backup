@@ -1,0 +1,64 @@
+\documentclass[12pt, letterpaper]{article}
+\usepackage{graphicx}
+\usepackage[colorlinks=true, urlcolor=blue, linkcolor=red]{hyperref}
+\graphicspath{{~/code/Java/OOP209/program1/}}
+\title{Program 2 Metadata Reader \\ \small Level attempted: 100}
+\author{Wesley Boudreau \\ CpS 209}
+\date{\today}
+\begin{document}
+\maketitle
+\pagebreak
+\begin{center}
+	Work Summary
+\end{center}
+\section{Program Report}
+\hrulefill \\
+Time spent testing and coding: 12 - 13 hours.
+\subsection{Requirements Implementation Summary}
+The following requirements have been implemented:
+\begin{itemize}
+	\item Cloned the submission repository.
+	\item Created gradle project.
+	\item Created PNGChunk class with the following instance variables:
+	\begin{itemize}
+		\item int start
+		\item int length
+		\item String type
+		\item byte[ ] data
+		\item int CRC
+	\end{itemize}
+\item Created PNGFile class with an array of PNGChunks
+\item Created PNGFileReader class to read the Signature and the PNGChunks from a file and create a PNGFile instance
+\item Threw proper exceptions and caught them in my main method
+\item Created keyword and data reader for the metadata in tEXt chunks
+\item Wrote this report
+\end{itemize}
+\subsection{Bug Summary}
+Actually running the code like the user would and java trying to run the code like a user would, results in needing two different paths to the file. If I try to run ./arun.sh \textless file\textgreater, I get file not found, and I need to run ./arun.sh app/\textless file\textgreater. This is not true for Process Builder, which gets file not found if I hard code app/ into the filepath.
+\subsection{Academic Integrity Report}
+By affixing my signature below, I certify that the accompanying work represents my own intellectual effort. 
+Furthermore, I have received no outside help other than what is documented below and/or in other source code comments. \\
+Signature: Wesley Boudreau
+\begin{center}
+	\begin{tabular}{|c|c|c|}
+		\hline
+		Name/Email/URL & Nature of help & Time spent \\
+		\hline
+		\href{https://www.google.com/search?q=how+to+throw+an+exception+in+java&oq=&gs_lcrp=EgZjaHJvbWUqBggDEEUYOzIICAAQRRgnGDsyCAgBEEUYJxg7MgYIAhBFGDsyBggDEEUYOzIGCAQQRRg8MgYIBRBFGD0yBggGEEUYPTIGCAcQLhhA0gEIOTMwOWowajGoAgCwAgA&sourceid=chrome&ie=UTF-8}{google.com} & finding syntax & $\approx$ 10 min. \\
+		\hline
+		\href{https://docs.oracle.com/en/java/javase/23/docs/api/index.html}{docs.oracle.com} & looking for syntax and methods & $\approx$ 50 min. \\
+		\hline
+		\href{https://www.youtube.com/shorts/SXHMnicI6Pg}{w3schools.com} & more syntax & $\approx$ 5 min. \\
+		\hline
+	\end{tabular}
+\end{center}
+\pagebreak
+\begin{center}
+	Test Coverage
+\end{center}
+\section{Test Coverage Report}
+\hrulefill
+\subsection{app}
+\includegraphics[scale=0.5]{app}
+% for further screenshots, type the command sleep <sufficient time to navigate from terminal to screen>; flameshot gui -p <directory you want it in>
+\end{document}

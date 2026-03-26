@@ -1,0 +1,10 @@
+# Object files
+*.o
+
+# Executables
+BigBoyComputer
+test_file
+
+# Random
+.cache/
+*.idx

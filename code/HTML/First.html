@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+	<head>
+
+	<script>
+		writeTitle = function(element, newTitle){
+			if(element.innerHTML === undefined){
+				return false;
+			}
+			element.innerHTML = newTitle;
+			return true;
+		}
+	</script>
+	</head>
+	<body>
+		<p id="title" style="color:red">Hello World</p>
+		<button id="button">Push Me</button>
+	</body>
+	<script>
+	    let pageTitle;
+		let count = 0;
+		writeTitle(pageTitle = document.getElementById("title"), "Called with a function");
+		let btn = document.getElementById("button");
+		btn.addEventListener("click", (e)=>{
+			writeTitle(e.target, "You clicked me!");
+			count = count + 1;
+			if (count == 2){
+				writeTitle(pageTitle, "New Page Title");
+			}
+		}
+		);
+	</script>
+</html>

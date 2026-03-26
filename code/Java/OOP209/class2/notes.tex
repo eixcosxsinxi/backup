@@ -1,0 +1,39 @@
+\documentclass[12pt, letterpaper]{article}
+JRE - executes class files
+JDK - Java Dev Kit
+var if type can be implied is a substitute for type
+JVM is part of the JRE and is called Java Virtual Machine.
+This is what executes the Java program
+
+-- Gradle --
+Gradle is a build system.
+A build system is a program taht spits out programs based on some input.
+A build system is used to generate a program (gradle run), run tests (gradle test and gradle build), 
+and remove build files (gradle clean).
+
+gradle commands:
+gradle run
+gradle jar (java archive) -compile only not run
+gradle build (compile and run/test)
+gradle install (crate a local execution file for command line args)
+gradle test (just test)
+gradle test jacocoTestReport (gives you how many lines have been tested)
+gradle clean (removes build folder [may need to manually need build folder])
++ combination (will do multiple)
+
+to take command line arguments, do gradle install then find and run ./arun with the arguments
+
+-- Unit Testing --
+"untested code is broken by design" - Django documentation
+
+Test Driven Design/Development
+Red, Green, Refactor
+
+Red: write test and test it. It will fail because the necessary code isn't there
+Green: write the code to pass it as fast as you can
+Refactor: look at the code and improve code quality
+
+import org.junit.jupiter.api.Test;
+iport static org.junit.jupiter.api.Assertions.*;
+
+\end{document}

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox fx:controller="app.MainWindow" xmlns:fx="http://javafx.com/fxml" stylesheets="/MainWindow.css"
+    spacing="10" prefHeight="200" prefWidth="300">
+
+	<Label fx:id="lblName" />
+	
+	<HBox>
+		<VBox>
+			<Label text="Updater" />
+			<Label text="" />
+			<Label text="Name:" />
+			<TextField fx:id="updName" text="Name" />
+			<Label text="Room:" />
+			<TextField fx:id="updRoom" text="Room" />
+			<Label text="Major:" />
+			<TextField fx:id="updMajor" text="Major" />
+			<Label text="Year:" />
+			<Slider fx:id="updYear" min="1" max="4" showTickLabels="true" showTickMarks="true" majorTickUnit="1" minorTickCount="0" blockIncrement="1" snapToTicks="true" />
+			<Label text="Town Student:" />
+			<CheckBox fx:id="cbTownie" />
+			<HBox>
+				<Button onAction="#Remove" text="Remove" />
+				<Button onAction="#Update" text="Update" />
+				<Button onAction="#Create" text="Create" />
+			</HBox>
+		</VBox>
+		<VBox>
+			<Label text="  |  " />
+			<Label text="  |  " />
+			<Label text="  |  " />
+			<Label text="  |  " />
+			<Label text="  |  " />
+			<Label text="  |  " />
+			<Label text="  |  " />
+			<Label text="  |  " />
+			<Label text="  |  " />
+			<Label text="  |  " />
+			<Label text="  |  " />
+			<Label text="  |  " />
+			<Label text="  |  " />
+			<Label text="  |  " />
+		</VBox>
+		<VBox>
+			<Label text="Viewer" />
+			<Label text="" />
+			<Label text="" />
+			<Label fx:id="vwName" text="Name:" />
+			<Label text="" />
+			<Label fx:id="vwEmail" text="Email:" />
+			<Label text="" />
+			<Label fx:id="vwRoom" text="Room:" />
+			<Label text="" />
+			<Label fx:id="vwMajor" text="Major:" />
+			<Label text="" />
+			<Label fx:id="vwYear" text="Year:" />
+			<Label text="" />
+			<Label fx:id="vwTownie" text="Town Student:" />
+			<HBox>
+				<Button onAction="#_Prev" text="Prev" />
+				<Button onAction="#_Next" text="Next" />
+			</HBox>
+		</VBox>
+	</HBox>
+</VBox>

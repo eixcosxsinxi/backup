@@ -1,0 +1,26 @@
+Program 3: DOS ASM Multitasking, ALPHA
+Timothy Cook (tcook548) and Wesley Boudreau (wboud177)
+12/1/2025
+
+Time:
+-> Timothy Cook: 25 hours
+-> Wesley Boudreau: 35 hours
+
+<IMPORTANT FOR PROGRAM USE!>
+>> How to use our shell to launch tasks <<
+
+Unlike regular multitasking programs that launch all the tasks at boot/launch, our program launches tasks through the use of a (very) basic 'shell' task. 
+
+To launch task 0, press the '0' key. (press it a few times to ensure that it works)
+To launch task 1, press the '1' key. (also press this at least twice)
+Task 2 is not used currently.
+
+To move 'Pac Man' once task 0 is launched, use the keys 'w', 's', 'a', and 'd' as the arrow keys with 'w' being 'up' and so on.
+
+Known Bugs:
+
+-> Have to press key multiple times to launch tasks. (Soon to be fixed)
+-> 'Pac-Man' movement is awkward and sometimes he appears in the wrong place
+-> No way to exit to DOS currently (Though this doesn't matter for the future of the project)
+-> Ghost gets stuck in the corner
+-> Occasional graphics glitches though these are not too common.

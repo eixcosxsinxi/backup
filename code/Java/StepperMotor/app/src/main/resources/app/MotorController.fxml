@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+
+<VBox fx:controller="app.view.MainWindow" xmlns:fx="http://javafx.com/fxml" stylesheets="@MainWindow.css" alignment="CENTER" spacing="10" prefHeight="200" prefWidth="300">
+	<HBox alignment="CENTER" >
+		<Label text="distance: " />
+		<TextField fx:id="distanceBox" prefWidth="30" GridPane.columnIndex="1" />
+		<VBox>
+			<Button onAction="#onDisUp" prefHeight="13" maxHeight="13" minHeight="13" />
+			<Button onAction="#onDisDown" prefHeight="13" maxHeight="13" minHeight="13" />
+		</VBox>
+	</HBox>
+	<HBox alignment="CENTER" >
+		<Label text="speed: " />
+		<TextField fx:id="speedBox" prefWidth="30" GridPane.columnIndex="1" />
+		<VBox>
+			<Button onAction="#onSpeedUp" prefHeight="13" maxHeight="13" minHeight="13" />
+			<Button onAction="#onSpeedDown" prefHeight="13" maxHeight="13" minHeight="13" />
+		</VBox>
+	</HBox>
+</VBox>

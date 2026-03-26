@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+
+<VBox fx:controller="app.MainWindow" xmlns:fx="http://javafx.com/fxml" stylesheets="@MainWindow.css" spacing="10" prefHeight="320" prefWidth="400" alignment="CENTER">
+
+    <ImageView fitWidth="200.0" fitHeight="250.0">
+        <image>
+            <Image url="@Question_mark.png"/>
+        </image>
+    </ImageView>
+
+    <Label text="Difficulty:"/>
+
+    <Slider fx:id="slDifficulty" min="10" max="30" showTickLabels="true" showTickMarks="true" majorTickUnit="1" minorTickCount="0" blockIncrement="1" snapToTicks="true" />
+
+    <Button onAction="#onStartClicked" text="Start" />
+
+    <!-- <Button onAction="#onGreetClicked" text="Greet the World"  />
+
+    <fx:define>
+        <ToggleGroup fx:id="group" />
+    </fx:define>
+
+    <ToggleButton text="Hello" selected="true" ToggleGroup="$group" />
+    <ToggleButton text="Howdy" ToggleGroup="$group"  />
+    <ToggleButton text="Greetings" ToggleGroup="$group"  /> -->
+</VBox>

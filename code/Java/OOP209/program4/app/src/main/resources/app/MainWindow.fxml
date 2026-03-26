@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox fx:controller="app.MainWindow" xmlns:fx="http://javafx.com/fxml" stylesheets="@MainWindow.css" alignment="CENTER" spacing="10" prefHeight="200" prefWidth="300">
+	<Label text="This is Battleship" styleClass="largeFont" />
+
+	<HBox spacing="30" alignment="CENTER" >
+		<GridPane fx:id="playerGridPane" >
+		</GridPane>
+		<GridPane fx:id="computerGridPane" >
+		</GridPane>
+		<VBox>
+			<HBox>
+				<Label fx:id="cheatLabel" />
+				<Button onAction="#onCheatMode" text="toggle cheat" />
+			</HBox>
+			<Label fx:id="turnLabel" />
+
+			<Button onAction="#onChangeClicked" text="Change Turn" />
+			<Button onAction="#onWinClicked" text="Win" />
+		</VBox>
+	</HBox>
+</VBox>

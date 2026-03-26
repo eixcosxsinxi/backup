@@ -1,0 +1,26 @@
+
+Snapshot Retention Policies via Kibana
+This is done through the Snapshot and Restore section in Kibana. The rough steps are:
+
+1.	In Kibana go to Stack Management → Snapshot and Restore
+2.	First you need a repository set up — this is just where snapshots get stored (could be a network drive, S3 bucket, etc). If one is already set up you'll see it there.
+3.	Then go to Policies → Create policy
+4.	When creating the policy you'll see a Retention section where you can set things like:
+
+	- Minimum number of snapshots to keep
+	- Maximum number of snapshots to keep
+	- Maximum age of a snapshot (e.g. delete anything older than 30 days)
+
+
+
+
+Index Lifecycle Management (ILM) via Kibana
+This one is under Stack Management → Index Lifecycle Policies → Create policy
+ILM has phases that data moves through over time:
+
+	- Hot — actively being written to
+	- Warm — no longer written to but still being searched
+	- Cold — rarely accessed
+	- Delete — automatically deleted
+
+You set age or size thresholds for when an index moves between phases, and ultimately gets deleted. So for example "delete this index after 60 days" means it never bloats your snapshots past that point.

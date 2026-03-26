@@ -1,0 +1,22 @@
+\documentclass[12pt, letterpaper]{article}
+\usepackage{graphicx} % importing the graphicx package
+\usepackage{esint} % for better integrals
+\usepackage{esvect} % for vectors
+\graphicspath{{images/}} % setting the path that graphicx uses
+\title{This is my first \LaTeX{} document}
+\author{Wesley Boudreau\thanks{thanks to online sources}}
+\date{\today}
+\begin{document}
+\maketitle
+This is some text that will eventually wrap around to the next 
+line so that I can see that the first line has an indent.
+Hopefully this will work. Here is a fraction: $\frac{3}{5}$.
+Here is a full line fraction: $$\frac{3}{5}$$
+This next piece is to test the bolding, underlining, and italics: 
+\textbf{Here is some bold text.} \textit{Here is some italic text.} 
+\underline{Here is some underlined text.} Here is some bold text 
+that has an emphasized word: \textbf{Hello, here is the \emph{emphasized}
+ word.} Here is divergence theorem:
+$$\oiint\limits_{S}\vec{F} \cdot \vec{N_u} dS = \iiint\limits_{V}\vec{\nabla} \cdot \vec{F} dV$$
+Here is a random thing: $\limsup_{n \to \infinity} a_{n} = lim_{n \to \infinity} \left( \sup_{k \geq n} a_{k} \right)$
+\end{document}

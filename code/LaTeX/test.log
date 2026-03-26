@@ -1,0 +1,1682 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) (preloaded format=pdflatex 2024.12.31)  13 JAN 2025 07:37
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**test.pdf
+(./test.pdf
+LaTeX2e <2024-11-01> patch level 1
+L3 programming layer <2024-12-09>
+
+! LaTeX Error: Missing \begin{document}.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.3 3
+      0 obj
+? 
+Missing character: There is no 3 in font nullfont!
+Missing character: There is no 0 in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no b in font nullfont!
+Missing character: There is no j in font nullfont!
+Missing character: There is no < in font nullfont!
+Missing character: There is no < in font nullfont!
+Missing character: There is no / in font nullfont!
+Missing character: There is no L in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no n in font nullfont!
+Missing character: There is no g in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no h in font nullfont!
+Missing character: There is no 1 in font nullfont!
+Missing character: There is no 3 in font nullfont!
+Missing character: There is no 1 in font nullfont!
+Missing character: There is no 1 in font nullfont!
+Missing character: There is no / in font nullfont!
+Missing character: There is no F in font nullfont!
+Missing character: There is no i in font nullfont!
+Missing character: There is no l in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no / in font nullfont!
+Missing character: There is no F in font nullfont!
+Missing character: There is no l in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no D in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no c in font nullfont!
+Missing character: There is no o in font nullfont!
+Missing character: There is no d in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no > in font nullfont!
+Missing character: There is no > in font nullfont!
+Missing character: There is no s in font nullfont!
+Missing character: There is no t in font nullfont!
+Missing character: There is no r in font nullfont!
+Missing character: There is no e in font nullfont!
+Missing character: There is no a in font nullfont!
+Missing character: There is no m in font nullfont!
+Missing character: There is no x in font nullfont!
+
+! LaTeX Error: Unicode character Ú (U+069D)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 xÚ
+       WËnÛF^^Tİë+Ø^^]UTÓy?^^BdQ^^C	Ò (PXHÄY°^^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèê...
+
+? h
+You may provide a definition with
+\DeclareUnicodeCharacter 
+? 
+Missing character: There is no W in font nullfont!
+
+! LaTeX Error: Invalid UTF-8 byte sequence (Ën).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 xÚWËn
+          ÛF^^Tİë+Ø^^]UTÓy?^^BdQ^^C	Ò (PXHÄY°^^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèê...
+
+? 
+
+! LaTeX Error: Invalid UTF-8 byte sequence (ÛF).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 xÚWËnÛF
+            ^^Tİë+Ø^^]UTÓy?^^BdQ^^C	Ò (PXHÄY°^^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèê...
+
+? 
+
+! LaTeX Error: Unicode character ^^T (U+0014)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 xÚWËnÛF^^T
+               İë+Ø^^]UTÓy?^^BdQ^^C	Ò (PXHÄY°^^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèê...
+
+? 
+
+! LaTeX Error: Invalid UTF-8 byte sequence (İë).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 xÚWËnÛF^^Tİë
+                 +Ø^^]UTÓy?^^BdQ^^C	Ò (PXHÄY°^^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèê...
+
+? 
+Missing character: There is no + in font nullfont!
+
+! LaTeX Error: Invalid UTF-8 byte sequence (Ø^^]).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 xÚWËnÛF^^Tİë+Ø^^]
+                      UTÓy?^^BdQ^^C	Ò (PXHÄY°^^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèê...
+
+? q
+OK, entering \batchmode...
+Missing character: There is no U in font nullfont!
+Missing character: There is no T in font nullfont!
+
+! LaTeX Error: Invalid UTF-8 byte sequence (Óy).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 xÚWËnÛF^^Tİë+Ø^^]UTÓy
+                          ?^^BdQ^^C	Ò (PXHÄY°^^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèê...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+Missing character: There is no ? in font nullfont!
+
+! LaTeX Error: Unicode character ^^B (U+0002)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 xÚWËnÛF^^Tİë+Ø^^]UTÓy?^^B
+                              dQ^^C	Ò (PXHÄY°^^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèê...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+Missing character: There is no d in font nullfont!
+Missing character: There is no Q in font nullfont!
+
+! LaTeX Error: Unicode character ^^C (U+0003)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 xÚWËnÛF^^Tİë+Ø^^]UTÓy?^^BdQ^^C
+                                   	Ò (PXHÄY°^^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèê...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Unicode character Ò  (U+04A0)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 xÚWËnÛF^^Tİë+Ø^^]UTÓy?^^BdQ^^C	Ò 
+                                      (PXHÄY°^^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèê...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+Missing character: There is no ( in font nullfont!
+Missing character: There is no P in font nullfont!
+Missing character: There is no X in font nullfont!
+Missing character: There is no H in font nullfont!
+
+! LaTeX Error: Unicode character  (U+000B)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 xÚWËnÛF^^Tİë+Ø^^]UTÓy?^^BdQ^^C	Ò (PXH
+                                           ÄY°^^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèê...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (ÄY).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 xÚWËnÛF^^Tİë+Ø^^]UTÓy?^^BdQ^^C	Ò (PXHÄY
+                                             °^^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèê...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "B0.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 xÚWËnÛF^^Tİë+Ø^^]UTÓy?^^BdQ^^C	Ò (PXHÄY°
+                                              ^^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèê...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Unicode character ^^R (U+0012)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 xÚWËnÛF^^Tİë+Ø^^]UTÓy?^^BdQ^^C	Ò (PXHÄY°^^R
+                                                 ^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèê...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Unicode character ^^] (U+001D)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...nÛF^^Tİë+Ø^^]UTÓy?^^BdQ^^C	Ò (PXHÄY°^^R^^]
+                                                  ^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèêÜs...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Unicode character ^^Q (U+0011)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...^^Tİë+Ø^^]UTÓy?^^BdQ^^C	Ò (PXHÄY°^^R^^]^^Q
+                                                  ¦D—’ê&‹~{Ï<H“òØ-ºâåèêÜsßÃ«...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Invalid UTF-8 byte "A6.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...^Tİë+Ø^^]UTÓy?^^BdQ^^C	Ò (PXHÄY°^^R^^]^^Q¦
+                                                  D—’ê&‹~{Ï<H“òØ-ºâåèêÜsßÃ«õ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+Missing character: There is no D in font nullfont!
+
+! LaTeX Error: Invalid UTF-8 byte "97.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...İë+Ø^^]UTÓy?^^BdQ^^C	Ò (PXHÄY°^^R^^]^^Q¦D—
+                                                  ’ê&‹~{Ï<H“òØ-ºâåèêÜsßÃ«õâû...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "92.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...ë+Ø^^]UTÓy?^^BdQ^^C	Ò (PXHÄY°^^R^^]^^Q¦D—’
+                                                  ê&‹~{Ï<H“òØ-ºâåèêÜsßÃ«õâû·...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (ê&‹).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...^^]UTÓy?^^BdQ^^C	Ò (PXHÄY°^^R^^]^^Q¦D—’ê&‹
+                                                  ~{Ï<H“òØ-ºâåèêÜsßÃ«õâû·Â^^...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (Ï<).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...TÓy?^^BdQ^^C	Ò (PXHÄY°^^R^^]^^Q¦D—’ê&‹~{Ï<
+                                                  H“òØ-ºâåèêÜsßÃ«õâû·Â^^Vœ^^...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+Missing character: There is no H in font nullfont!
+
+! LaTeX Error: Invalid UTF-8 byte "93.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...y?^^BdQ^^C	Ò (PXHÄY°^^R^^]^^Q¦D—’ê&‹~{Ï<H“
+                                                  òØ-ºâåèêÜsßÃ«õâû·Â^^Vœ^^R­...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (òØ-º).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...BdQ^^C	Ò (PXHÄY°^^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-º
+                                                  âåèêÜsßÃ«õâû·Â^^Vœ^^R­¹*Ö·...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (âåè).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...^^C	Ò (PXHÄY°^^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåè
+                                                  êÜsßÃ«õâû·Â^^Vœ^^R­¹*Ö·^^E...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (êÜs).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...	Ò (PXHÄY°^^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèêÜs
+                                                  ßÃ«õâû·Â^^Vœ^^R­¹*Ö·^^E3ŒP...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (ßÃ).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ... (PXHÄY°^^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèêÜsßÃ
+                                                  «õâû·Â^^Vœ^^R­¹*Ö·^^E3ŒPg...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "AB.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...(PXHÄY°^^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèêÜsßÃ«
+                                                  õâû·Â^^Vœ^^R­¹*Ö·^^E3ŒPgM...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "F5.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...PXHÄY°^^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèêÜsßÃ«õ
+                                                  âû·Â^^Vœ^^R­¹*Ö·^^E3ŒPgM^...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (âû·).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...ÄY°^^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèêÜsßÃ«õâû·
+                                                  Â^^Vœ^^R­¹*Ö·^^E3ŒPgM^^Uq...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (Â^^V).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...^^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèêÜsßÃ«õâû·Â^^V
+                                                  œ^^R­¹*Ö·^^E3ŒPgM^^UqÜ^^V...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "9C.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...^R^^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèêÜsßÃ«õâû·Â^^Vœ
+                                                  ^^R­¹*Ö·^^E3ŒPgM^^UqÜ^^Vë...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Unicode character ^^R (U+0012)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...^]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèêÜsßÃ«õâû·Â^^Vœ^^R
+                                                  ­¹*Ö·^^E3ŒPgM^^UqÜ^^Vëmñ±...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Invalid UTF-8 byte "AD.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...]^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèêÜsßÃ«õâû·Â^^Vœ^^R­
+                                                  ¹*Ö·^^E3ŒPgM^^UqÜ^^Vëmñ±\...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "B9.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...^^Q¦D—’ê&‹~{Ï<H“òØ-ºâåèêÜsßÃ«õâû·Â^^Vœ^^R­¹
+                                                  *Ö·^^E3ŒPgM^^UqÜ^^Vëmñ±\ï...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+Missing character: There is no * in font nullfont!
+
+! LaTeX Error: Unicode character Ö· (U+05B7)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...¦D—’ê&‹~{Ï<H“òØ-ºâåèêÜsßÃ«õâû·Â^^Vœ^^R­¹*Ö·
+                                                  ^^E3ŒPgM^^UqÜ^^Vëmñ±\ïšãr...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Unicode character ^^E (U+0005)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...’ê&‹~{Ï<H“òØ-ºâåèêÜsßÃ«õâû·Â^^Vœ^^R­¹*Ö·^^E
+                                                  3ŒPgM^^UqÜ^^Vëmñ±\ïšãr%(/...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+Missing character: There is no 3 in font nullfont!
+
+! LaTeX Error: Invalid UTF-8 byte "8C.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...&‹~{Ï<H“òØ-ºâåèêÜsßÃ«õâû·Â^^Vœ^^R­¹*Ö·^^E3Œ
+                                                  PgM^^UqÜ^^Vëmñ±\ïšãr%(/‡ç...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+Missing character: There is no P in font nullfont!
+Missing character: There is no g in font nullfont!
+
+! LaTeX Error: Unicode character  (U+000B)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...{Ï<H“òØ-ºâåèêÜsßÃ«õâû·Â^^Vœ^^R­¹*Ö·^^E3ŒPg
+                                                  M^^UqÜ^^Vëmñ±\ïšãr%(/‡ç~Éu...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+Missing character: There is no M in font nullfont!
+
+! LaTeX Error: Unicode character ^^U (U+0015)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...“òØ-ºâåèêÜsßÃ«õâû·Â^^Vœ^^R­¹*Ö·^^E3ŒPgM^^U
+                                                  qÜ^^Vëmñ±\ïšãr%(/‡ç~Éuù%Ê7...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+Missing character: There is no q in font nullfont!
+
+! LaTeX Error: Invalid UTF-8 byte sequence (Ü^^V).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...âåèêÜsßÃ«õâû·Â^^Vœ^^R­¹*Ö·^^E3ŒPgM^^UqÜ^^V
+                                                  ëmñ±\ïšãr%(/‡ç~Éuù%Ê7”Éş¸d...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (ëmñ).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...êÜsßÃ«õâû·Â^^Vœ^^R­¹*Ö·^^E3ŒPgM^^UqÜ^^Vëmñ
+                                                  ±\ïšãr%(/‡ç~Éuù%Ê7”Éş¸då)¾...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "B1.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...ÜsßÃ«õâû·Â^^Vœ^^R­¹*Ö·^^E3ŒPgM^^UqÜ^^Vëmñ±
+                                                  \ïšãr%(/‡ç~Éuù%Ê7”Éş¸då)¾ÿ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+! Undefined control sequence.
+l.9 ...ßÃ«õâû·Â^^Vœ^^R­¹*Ö·^^E3ŒPgM^^UqÜ^^Vëmñ±\ï
+                                                  šãr%(/‡ç~Éuù%Ê7”Éş¸då)¾ÿ´ü...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+
+! LaTeX Error: Invalid UTF-8 byte "9A.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.9 ...Ã«õâû·Â^^Vœ^^R­¹*Ö·^^E3ŒPgM^^UqÜ^^Vëmñ±\ïš
+                                                  ãr%(/‡ç~Éuù%Ê7”Éş¸då)¾ÿ´ü´...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (ãrC).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C
+      „b^^EN˜ˆ¨?$½™}C´µÅj¢¶öj^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "84.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C„
+       b^^EN˜ˆ¨?$½™}C´µÅj¢¶öj^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+Missing character: There is no b in font nullfont!
+
+! LaTeX Error: Unicode character ^^E (U+0005)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C„b^^E
+           N˜ˆ¨?$½™}C´µÅj¢¶öj^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+Missing character: There is no N in font nullfont!
+
+! LaTeX Error: Invalid UTF-8 byte "98.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C„b^^EN˜
+             ˆ¨?$½™}C´µÅj¢¶öj^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "88.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C„b^^EN˜ˆ
+              ¨?$½™}C´µÅj¢¶öj^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "A8.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C„b^^EN˜ˆ¨
+               ?$½™}C´µÅj¢¶öj^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+Missing character: There is no ? in font nullfont!
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <7> on input line 10.
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <5> on input line 10.
+
+! LaTeX Error: Invalid UTF-8 byte "BD.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C„b^^EN˜ˆ¨?$½
+                  ™}C´µÅj¢¶öj^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "99.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C„b^^EN˜ˆ¨?$½™
+                   }C´µÅj¢¶öj^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+! Extra }, or forgotten $.
+l.10 C„b^^EN˜ˆ¨?$½™}
+                    C´µÅj¢¶öj^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+I've deleted a group-closing symbol because it seems to be
+spurious, as in `$x}$'. But perhaps the } is legitimate and
+you forgot something else, as in `\hbox{$x}'. In such cases
+the way to recover is to insert both the forgotten and the
+deleted material, e.g., by typing `I$}'.
+
+
+! LaTeX Error: Invalid UTF-8 byte "B4.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C„b^^EN˜ˆ¨?$½™}C´
+                      µÅj¢¶öj^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "B5.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C„b^^EN˜ˆ¨?$½™}C´µ
+                       Åj¢¶öj^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (Åj).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C„b^^EN˜ˆ¨?$½™}C´µÅj
+                         ¢¶öj^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "A2.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C„b^^EN˜ˆ¨?$½™}C´µÅj¢
+                          ¶öj^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "B6.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C„b^^EN˜ˆ¨?$½™}C´µÅj¢¶
+                           öj^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "F6.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C„b^^EN˜ˆ¨?$½™}C´µÅj¢¶ö
+                            j^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Unicode character ^^E (U+0005)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C„b^^EN˜ˆ¨?$½™}C´µÅj¢¶öj^^E
+                                ƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Invalid UTF-8 byte "83.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C„b^^EN˜ˆ¨?$½™}C´µÅj¢¶öj^^Eƒ
+                                 ŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "8A.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C„b^^EN˜ˆ¨?$½™}C´µÅj¢¶öj^^EƒŠ
+                                  Pş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "FE.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C„b^^EN˜ˆ¨?$½™}C´µÅj¢¶öj^^EƒŠPş
+                                    ^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Unicode character ^^G (U+0007)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C„b^^EN˜ˆ¨?$½™}C´µÅj¢¶öj^^EƒŠPş^^G
+                                       )^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Unicode character ^^S (U+0013)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C„b^^EN˜ˆ¨?$½™}C´µÅj¢¶öj^^EƒŠPş^^G)^^S
+                                           «7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Invalid UTF-8 byte "AB.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C„b^^EN˜ˆ¨?$½™}C´µÅj¢¶öj^^EƒŠPş^^G)^^S«
+                                            7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (ã^^OÌ).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 C„b^^EN˜ˆ¨?$½™}C´µÅj¢¶öj^^EƒŠPş^^G)^^S«7ã^^OÌ
+                                                  ãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (ãç).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...N˜ˆ¨?$½™}C´µÅj¢¶öj^^EƒŠPş^^G)^^S«7ã^^OÌãç
+                                                  ¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖÊ*"...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "BF.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...˜ˆ¨?$½™}C´µÅj¢¶öj^^EƒŠPş^^G)^^S«7ã^^OÌãç¿
+                                                  E^^ZÛn¹^^BÉÍy_^^_<ÛSÖÊ*"•...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Unicode character ^^Z (U+001A)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...$½™}C´µÅj¢¶öj^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^Z
+                                                  Ûn¹^^BÉÍy_^^_<ÛSÖÊ*"•)V^^...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (Ûn).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...™}C´µÅj¢¶öj^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn
+                                                  ¹^^BÉÍy_^^_<ÛSÖÊ*"•)V^^BO...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "B9.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...}C´µÅj¢¶öj^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹
+                                                  ^^BÉÍy_^^_<ÛSÖÊ*"•)V^^BOÇ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Unicode character ^^B (U+0002)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...µÅj¢¶öj^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^B
+                                                  ÉÍy_^^_<ÛSÖÊ*"•)V^^BOÇ#À¯...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (ÉÍ).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...j¢¶öj^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍ
+                                                  y_^^_<ÛSÖÊ*"•)V^^BOÇ#À¯KË...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+! Missing { inserted.
+<to be read again> 
+                   \begingroup 
+l.10 ...^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_
+                                                  <ÛSÖÊ*"•)V^^BOÇ#À¯KËËúØÖŞ...
+A left brace was mandatory here, so I've put one in.
+You might want to delete and/or insert some corrections
+so that I will find a matching right brace soon.
+(If you're confused by all this, try typing `I}' now.)
+
+
+! LaTeX Error: Unicode character ^^_ (U+001F)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...^^EƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_
+                                                  <ÛSÖÊ*"•)V^^BOÇ#À¯KËËúØÖŞ...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (ÛS).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...ƒŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛS
+                                                  ÖÊ*"•)V^^BOÇ#À¯KËËúØÖŞAnÊ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "8E.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...ŠPş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛS
+                                                  ÖÊ*"•)V^^BOÇ#À¯KËËúØÖŞAnÊ«...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (ÖÊ).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...ş^^G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖÊ
+                                                  *"•)V^^BOÇ#À¯KËËúØÖŞAnÊ«î¼...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "95.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...G)^^S«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖÊ*"•
+                                                  )V^^BOÇ#À¯KËËúØÖŞAnÊ«î¼íëê...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Unicode character ^^B (U+0002)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...«7ã^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖÊ*"•)V^^B
+                                                  OÇ#À¯KËËúØÖŞAnÊ«î¼íëê^^\^^...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (Ç#).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...^^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖÊ*"•)V^^BOÇ#
+                                                  À¯KËËúØÖŞAnÊ«î¼íëê^^\^^A”....
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "C0.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...^OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖÊ*"•)V^^BOÇ#À
+                                                  ¯KËËúØÖŞAnÊ«î¼íëê^^\^^A”.^...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "AF.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...OÌãç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖÊ*"•)V^^BOÇ#À¯
+                                                  KËËúØÖŞAnÊ«î¼íëê^^\^^A”.^^...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (ËË).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...ç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖÊ*"•)V^^BOÇ#À¯KËË
+                                                  úØÖŞAnÊ«î¼íëê^^\^^A”.^^\qš...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "FA.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...ç¿E^^ZÛn¹^^BÉÍy_^^_<ÛSÖÊ*"•)V^^BOÇ#À¯KËËú
+                                                  ØÖŞAnÊ«î¼íëê^^\^^A”.^^\qšë...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (ØÖ).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...E^^ZÛn¹^^BÉÍy_^^_<ÛSÖÊ*"•)V^^BOÇ#À¯KËËúØÖ
+                                                  ŞAnÊ«î¼íëê^^\^^A”.^^\qšëà^...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (ŞA).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...^ZÛn¹^^BÉÍy_^^_<ÛSÖÊ*"•)V^^BOÇ#À¯KËËúØÖŞA
+                                                  nÊ«î¼íëê^^\^^A”.^^\qšëà^^V...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Unicode character Ê« (U+02AB)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...n¹^^BÉÍy_^^_<ÛSÖÊ*"•)V^^BOÇ#À¯KËËúØÖŞAnÊ«
+                                                  î¼íëê^^\^^A”.^^\qšëà^^VÕD^...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (î¼í).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...^BÉÍy_^^_<ÛSÖÊ*"•)V^^BOÇ#À¯KËËúØÖŞAnÊ«î¼í
+                                                  ëê^^\^^A”.^^\qšëà^^VÕD^^VŠ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (ëê^^\).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ..._^^_<ÛSÖÊ*"•)V^^BOÇ#À¯KËËúØÖŞAnÊ«î¼íëê^^\
+                                                  ^^A”.^^\qšëà^^VÕD^^VŠpªã^^...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Unicode character ^^A (U+0001)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ..._<ÛSÖÊ*"•)V^^BOÇ#À¯KËËúØÖŞAnÊ«î¼íëê^^\^^A
+                                                  ”.^^\qšëà^^VÕD^^VŠpªã^^?¿Í...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Invalid UTF-8 byte "94.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...<ÛSÖÊ*"•)V^^BOÇ#À¯KËËúØÖŞAnÊ«î¼íëê^^\^^A”
+                                                  .^^\qšëà^^VÕD^^VŠpªã^^?¿ÍZ...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Unicode character ^^\ (U+001C)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...ÖÊ*"•)V^^BOÇ#À¯KËËúØÖŞAnÊ«î¼íëê^^\^^A”.^^\
+                                                  qšëà^^VÕD^^VŠpªã^^?¿ÍZaˆ¦²...
+
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Invalid UTF-8 byte "9A.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...*"•)V^^BOÇ#À¯KËËúØÖŞAnÊ«î¼íëê^^\^^A”.^^\qš
+                                                  ëà^^VÕD^^VŠpªã^^?¿ÍZaˆ¦²^^...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (ëà^^V).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...^^BOÇ#À¯KËËúØÖŞAnÊ«î¼íëê^^\^^A”.^^\qšëà^^V
+                                                  ÕD^^VŠpªã^^?¿ÍZaˆ¦²^^Bf^^D...
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (ÕD).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...BOÇ#À¯KËËúØÖŞAnÊ«î¼íëê^^\^^A”.^^\qšëà^^VÕD
+                                                  ^^VŠpªã^^?¿ÍZaˆ¦²^^Bf^^D¢Ë¢êû
+
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Unicode character ^^V (U+0016)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...#À¯KËËúØÖŞAnÊ«î¼íëê^^\^^A”.^^\qšëà^^VÕD^^V
+                                                  Špªã^^?¿ÍZaˆ¦²^^Bf^^D¢Ë¢êû
+You may provide a definition with
+\DeclareUnicodeCharacter 
+
+
+! LaTeX Error: Invalid UTF-8 byte "8A.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...À¯KËËúØÖŞAnÊ«î¼íëê^^\^^A”.^^\qšëà^^VÕD^^VŠ
+                                                  pªã^^?¿ÍZaˆ¦²^^Bf^^D¢Ë¢êû
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "AA.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...KËËúØÖŞAnÊ«î¼íëê^^\^^A”.^^\qšëà^^VÕD^^VŠpª
+                                                  ã^^?¿ÍZaˆ¦²^^Bf^^D¢Ë¢êû
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+! Text line contains an invalid character.
+l.10 ...ØÖŞAnÊ«î¼íëê^^\^^A”.^^\qšëà^^VÕD^^VŠpªã^^?
+                                                  ¿ÍZaˆ¦²^^Bf^^D¢Ë¢êû
+A funny symbol that I can't read has just been input.
+Continue, and I'll forget that it ever happened.
+
+
+! LaTeX Error: Invalid UTF-8 byte sequence (ã¿Í).
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...ŞAnÊ«î¼íëê^^\^^A”.^^\qšëà^^VÕD^^VŠpªã^^?¿Í
+                                                  Zaˆ¦²^^Bf^^D¢Ë¢êû
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "88.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...Ê«î¼íëê^^\^^A”.^^\qšëà^^VÕD^^VŠpªã^^?¿ÍZaˆ
+                                                  ¦²^^Bf^^D¢Ë¢êû
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "A6.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...«î¼íëê^^\^^A”.^^\qšëà^^VÕD^^VŠpªã^^?¿ÍZaˆ¦
+                                                  ²^^Bf^^D¢Ë¢êû
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Invalid UTF-8 byte "B2.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...î¼íëê^^\^^A”.^^\qšëà^^VÕD^^VŠpªã^^?¿ÍZaˆ¦²
+                                                  ^^Bf^^D¢Ë¢êû
+The document does not appear to be in UTF-8 encoding.
+Try adding \UseRawInputEncoding as the first line of the file
+or specify an encoding such as \usepackage [latin1]{inputenc}
+in the document preamble.
+Alternatively, save the file in UTF-8 using your editor or another tool
+
+
+! LaTeX Error: Unicode character ^^B (U+0002)
+               not set up for use with LaTeX.
+
+See the LaTeX manual or LaTeX Companion for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.10 ...ëê^^\^^A”.^^\qšëà^^VÕD^^VŠpªã^^?¿ÍZaˆ¦²^^B
+                                                  f^^D¢Ë¢êû
+(That makes 100 errors; please try again.) 
+Here is how much of TeX's memory you used:
+ 54 strings out of 473254
+ 743 string characters out of 5717955
+ 390924 words of memory out of 5000000
+ 23361 multiletter control sequences out of 15000+600000
+ 558069 words of font info for 36 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 18i,2n,18p,149b,70s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+!  ==> Fatal error occurred, no output PDF file produced!
